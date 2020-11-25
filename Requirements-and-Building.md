@@ -18,3 +18,12 @@ Recommended additional packages you should install manually via package manager:
 * `gstreamer-vaapi` - hardware acceleration
 
 Please note that packages naming varies by distro.
+
+## Build Clapper from git
+Run in terminal:
+```shell
+meson builddir --prefix=/usr/local
+sudo meson install -C builddir
+```
+
+Remember that you also need `gtk4glsink` as stated in requirements above.
