@@ -1,4 +1,4 @@
-**IMPORTANT:** This functionality is not working in Flatpak version yet.
+**IMPORTANT:** This functionality is limited in Flatpak version to contents of user "Videos" directory by default.
 
 Clapper can open playlist files. Playlist file is a standard text file with a `.claps` file extension.
 It should contain a single file path per line. The file path can be either absolute or relative.
