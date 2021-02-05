@@ -59,4 +59,3 @@ When installing from non-flatpak package in order to use `VA-API` using newer an
 gst-inspect-1.0 vah264dec
 gst-inspect-1.0 vaapi
 ```
-On some older GPUs you might need to export `GST_VAAPI_ALL_DRIVERS=1` environment variable.
