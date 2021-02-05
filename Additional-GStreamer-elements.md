@@ -54,7 +54,7 @@ sudo pacman -S \
 ```
 </details>
 
-When installing from non-flatpak package, to use `VA-API` with H.264 videos, make sure you have `gst-plugins-bad` 1.18+. For other codecs additionally install `gstreamer1-vaapi`. Verify with:
+When installing from non-flatpak package in order to use `VA-API` using newer and experimental `va` plugins make sure you have `gst-plugins-bad` 1.18+. Due to being experimental, these plugins are disabled by default and can be enabled using GStreamer plugin ranking inside Clapper preferences dialog. For older and more stable `VA-API` codecs, additionally install `gstreamer1-vaapi`. Verify with:
 ```shell
 gst-inspect-1.0 vah264dec
 gst-inspect-1.0 vaapi
