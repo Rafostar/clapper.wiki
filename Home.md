@@ -7,3 +7,6 @@
 * [[Playlists]]
 * [[Hardware acceleration]]
 * [[Floating mode]]
+
+### Tips & Tricks
+* [[Play DVB TV]]
