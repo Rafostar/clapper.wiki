@@ -1,5 +1,3 @@
-## Hardware acceleration
-
 Clapper uses hardware acceleration by default, when available both CPU and RAM usage should be much lower.
 
 ### AMD/Intel
