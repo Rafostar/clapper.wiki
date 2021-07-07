@@ -12,6 +12,6 @@ Hardware acceleration on Nvidia GPUs is supported through NVDEC. This requires N
 
 ### Mobile devices (V4L2 codecs)
 
-V4L2 stateless decoders are available since GStreamer 1.19 and are used by default on mobile/embedded devices. Mobile devices usually use GL ES instead of OpenGL, so users should manually tell GStreamer to use it by exporting `GST_GL_API=gles2` environment variable.
+V4L2 stateless decoders are gradually added to GStreamer during 1.19 development and are used by default on mobile/embedded devices. Mobile devices usually use GL ES instead of OpenGL, so users should manually tell GStreamer to use it by exporting `GST_GL_API=gles2` environment variable.
 
 Due to a bug in GStreamer `playbin2` element, `GstVideoMeta` is not passed through pipeline which causes the `v4l2` decoders to copy frames and reduce performance. In order to workaround this bug you can use newer `playbin3` element with `GST_CLAPPER_USE_PLAYBIN3=1` environment variable.
