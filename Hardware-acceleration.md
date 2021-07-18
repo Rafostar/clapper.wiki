@@ -10,6 +10,10 @@ On some older GPUs you might need to export `GST_VAAPI_ALL_DRIVERS=1` environmen
 
 Hardware acceleration on Nvidia GPUs is supported through NVDEC. This requires Nvidia proprietary GPU drivers.
 
+In order to force the usage of NV codecs (including systems that have VAAPI capable iGPU), open Clapper preferences, go to advanced page, add `nvh264dec` to the list and apply a rank to it higher then any other GStreamer decoder (e.g. 300). Repeat those steps for every codec you wish to have decoded via your Nvidia GPU. List of these can be found [here](https://gstreamer.freedesktop.org/documentation/nvcodec/?gi-language=c).
+
+If you want to use stateless decoders such as `nvh264sldec` and `nvh265sldec` with fewer features but improved latency. You can set the environment variable `GST_USE_NV_STATELESS_CODEC=h264` to use the stateless decoder variant as `nvh264dec` instead of the "normal" NVDEC decoder implementation.
+
 ### Mobile devices (V4L2 codecs)
 
 V4L2 stateless decoders are gradually added to GStreamer during 1.19 development and are used by default on mobile/embedded devices. Mobile devices usually use GL ES instead of OpenGL, so users should manually tell GStreamer to use it by exporting `GST_GL_API=gles2` environment variable.
