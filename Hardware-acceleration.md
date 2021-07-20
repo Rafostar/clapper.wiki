@@ -6,7 +6,7 @@ GStreamer now has two different plugins that provide hardware acceleration `vaap
 
 On some older GPUs you might need to export `GST_VAAPI_ALL_DRIVERS=1` environment variable.
 
-### Nvidia
+### NVIDIA
 
 Hardware acceleration on Nvidia GPUs is supported through NVDEC. This requires Nvidia proprietary GPU drivers.
 
