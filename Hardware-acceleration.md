@@ -14,7 +14,7 @@ If you want to use stateless decoders such as `nvh264sldec` and `nvh265sldec` wi
 
 ### Mobile devices (V4L2 codecs)
 
-V4L2 stateless decoders are gradually added to GStreamer during 1.19 development and are used by default on mobile/embedded devices (mainly on Allwinner, Rockchip and i.MX). Mobile devices usually use GL ES instead of OpenGL. Since version 0.4.0 Clapper will automatically use GLES on the decoding side if GTK is also using it, otherwise you can manually tell GStreamer to use it by exporting `GST_GL_API=gles2` environment variable.
+V4L2 stateless decoders are gradually added to GStreamer during 1.19 development and are used by default on mobile/embedded devices (mainly on Allwinner, Rockchip and i.MX). Mobile devices usually use GLES instead of normal OpenGL. Since version 0.4.0 Clapper will automatically use GLES on the decoding side if GTK is also using it, otherwise you can manually tell GStreamer to use it by exporting `GST_GL_API=gles2` environment variable.
 
 Due to a bug in GStreamer `playbin2` element, `GstVideoMeta` is not passed through pipeline which causes the `v4l2` decoders to copy frames and reduce performance*. In order to workaround this bug you can use newer `playbin3` element by either enabling it in Clapper preferences or exporting `GST_CLAPPER_USE_PLAYBIN3=1` environment variable.
 
