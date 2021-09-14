@@ -18,4 +18,4 @@ V4L2 stateless decoders are gradually added to GStreamer during 1.19 development
 
 Due to a bug in GStreamer `playbin2` element, `GstVideoMeta` is not passed through pipeline which causes the `v4l2` decoders to copy frames and reduce performance*. In order to workaround this bug you can use newer `playbin3` element by either enabling it in Clapper preferences or exporting `GST_CLAPPER_USE_PLAYBIN3=1` environment variable.
 
-* Flatpak version from Flathub has a workaround applied, so until fixed in GStreamer, this version should also work with playbin2 (default).
+\* Flatpak version from Flathub has a workaround applied, so until fixed in GStreamer, this version should also work with playbin2 (default).
