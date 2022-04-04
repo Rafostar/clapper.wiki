@@ -1,5 +1,7 @@
 Clapper uses hardware acceleration by default, when available both CPU and RAM usage should be much lower.
 
+**NOTE:** Because of this `mesa` issue: https://gitlab.freedesktop.org/mesa/mesa/-/issues/149, GTK4 does not use EGL on Xorg session. Without EGL we cannot use DMABufs for zero-copy (good performance). Due to that, using Wayland session is recommended.
+
 ### AMD/Intel
 
 GStreamer now has two different plugins that provide hardware acceleration `vaapi` (provided by [gstreamer-vaapi](https://gitlab.freedesktop.org/gstreamer/gstreamer-vaapi)) and newer `va` (part of [gst-plugins-bad](https://gitlab.freedesktop.org/gstreamer/gst-plugins-bad)). Starting with GStreamer 1.19.1, Clapper gradually enables and uses new `va` decoders by default. Otherwise older `vaapi` plugins are used. You can control which one to use in Clapper preferences "Plugin ranking" by changing their default rank to be higher then alternative (e.g. apply rank 300 to `vah264dec` and so on).
