@@ -1,15 +1,15 @@
-Other required GStreamer elements installation (required for non-flatpak only):
+Other required GStreamer elements installation (required for non-Flatpak only):
 <details>
   <summary><b>Debian/Ubuntu</b></summary>
 
 ```shell
 sudo apt install \
+  gstreamer1.0-gl \
   gstreamer1.0-plugins-base \
   gstreamer1.0-plugins-good \
   gstreamer1.0-plugins-bad \
-  gstreamer1.0-gl \
-  gstreamer1.0-libav \
-  gstreamer-vaapi
+  gstreamer1.0-plugins-ugly \
+  gstreamer1.0-libav
 ```
 </details>
 
@@ -23,8 +23,9 @@ sudo dnf install \
   gstreamer1-plugins-good \
   gstreamer1-plugins-bad-free \
   gstreamer1-plugins-bad-free-extras \
-  gstreamer1-libav \
-  gstreamer1-vaapi
+  gstreamer1-plugins-ugly \
+  gstreamer1-plugins-ugly-free \
+  gstreamer1-libav
 ```
 </details>
 
@@ -36,8 +37,8 @@ sudo zypper install \
   gstreamer-plugins-base \
   gstreamer-plugins-good \
   gstreamer-plugins-bad \
-  gstreamer-plugins-libav \
-  gstreamer-plugins-vaapi
+  gstreamer-plugins-ugly \
+  gstreamer-plugins-libav
 ```
 </details>
 
@@ -48,14 +49,15 @@ sudo zypper install \
 sudo pacman -S \
   gst-plugins-base \
   gst-plugins-good \
-  gst-plugins-bad-libs \
+  gst-plugins-bad \
+  gst-plugins-ugly \
   gst-libav \
-  gstreamer-vaapi
+  gst-plugin-va
 ```
 </details>
 
-When installing from non-flatpak package in order to use `VA-API` using newer and experimental `va` plugins make sure you have `gst-plugins-bad` 1.18+. Due to being experimental, these plugins are disabled by default and can be enabled using GStreamer plugin ranking inside Clapper preferences dialog. For older and more stable `VA-API` codecs, additionally install `gstreamer1-vaapi`. Verify with:
+When installing additional packages, in order to use `VA-API` using newer and experimental `va` plugin make sure you have `gst-plugins-bad` (or `gst-plugin-va` on Arch linux). For older `VA-API` codecs, you can additionally install `gstreamer1-vaapi`. Verify with:
 ```shell
-gst-inspect-1.0 vah264dec
+gst-inspect-1.0 va
 gst-inspect-1.0 vaapi
 ```
