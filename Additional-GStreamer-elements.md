@@ -40,6 +40,8 @@ sudo zypper install \
   gstreamer-plugins-ugly \
   gstreamer-plugins-libav
 ```
+
+More information about installing codecs on openSUSE can be found [here](https://en.opensuse.org/SDB:Installing_codecs_from_Packman_repositories).
 </details>
 
 <details>
