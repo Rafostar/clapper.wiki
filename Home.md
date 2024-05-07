@@ -1,6 +1,5 @@
 ## Clapper Manual
-### Installation from source code
-* [[Requirements and Building]]
+### Installation from source code / native package
 * [[Additional GStreamer elements]]
 
 ### Features overview
